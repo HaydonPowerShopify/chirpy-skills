@@ -14,7 +14,7 @@
 curl -s https://wearechirpy.com/sitemap_articles_1.xml | grep -o '<loc>[^<]*' | grep -i 'keyword'
 # the latest ~30 posts, including very new ones the sitemap may not list yet
 curl -s https://wearechirpy.com/blogs/a-headucation.atom | grep -o '<title>[^<]*'
-# confirm by searching a post's text for a sentence from the email
+# then search the posts' text for a distinctive sentence from the email (titles can differ)
 curl -s "<post-url>" | grep -c "a distinctive sentence from the email"
 ```
 
