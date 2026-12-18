@@ -1,0 +1,12 @@
+{
+  "name": "chirpy-skills",
+  "owner": { "name": "Haydon Power" },
+  "description": "Claude skills for the Chirpy Shopify store",
+  "plugins": [
+    {
+      "name": "chirpy",
+      "source": "./",
+      "description": "Turn the weekly A Headucation email into a blog post, and build pages on the Chirpy theme with a preview link."
+    }
+  ]
+}

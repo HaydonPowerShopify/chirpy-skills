@@ -1,0 +1,7 @@
+{
+  "name": "chirpy",
+  "description": "Turn the weekly A Headucation email into a blog post, and build pages on the Chirpy theme with a preview link.",
+  "version": "1.0.0",
+  "author": { "name": "Haydon Power" },
+  "homepage": "https://github.com/HaydonPowerShopify/chirpy-skills"
+}
