@@ -18,8 +18,8 @@ This is drawn from the posts already on wearechirpy.com/blogs/a-headucation. Use
 
 ## How a post is put together
 
-1. **Opening.** Any subheading or standfirst from the email first, then two to four short paragraphs that open on a moment parents will recognise.
-2. **Sections.** `<h2>` headings in the email's own words, mostly sentence case. A letter-style email with no headings stays as paragraphs.
+1. **Opening.** Keep the email's order: usually any subheading or standfirst, then the credentials line, then the opening paragraphs.
+2. **Sections.** `<h2>` headings in the email's own words and capitalisation. A letter-style email with no headings stays as paragraphs.
 3. **Practical help.** Tips as a list or as short bold-led paragraphs (`<p><strong>Name the feeling</strong><br>…</p>`), matching how the email lays them out.
 4. **Ending.** The email's own ending: a takeaway, reassurance or sign-off. Don't add a recap.
 5. **References.** If the email lists sources, finish with `<h2>References</h2>` and a numbered list. If it doesn't, leave it out. Don't invent sources.
@@ -28,7 +28,7 @@ This is drawn from the posts already on wearechirpy.com/blogs/a-headucation. Use
 
 The theme template already adds the "Subscribe & Save" product promo, share buttons and next/previous links below the post.
 
-- If the email closes with a line about Chirpy's products, keep that sentence and link the product or collection it names.
+- If the email closes with a line about Chirpy's products, keep that sentence. Link it only if you know where it should go, for example a product or collection it names. Otherwise leave it as plain text.
 - Drop the email's buttons and product photos.
 - Don't add any sales copy of your own.
 

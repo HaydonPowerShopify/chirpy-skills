@@ -7,14 +7,16 @@
 
 ## Two quick checks first (no store access needed)
 
-**Is it already on the blog?** Look for the headline in the blog's article list:
+**Is it already on the blog?** Older posts sometimes have a different title from the email, so look for the topic and a distinctive phrase, not only the headline:
 
 ```bash
-curl -s https://wearechirpy.com/sitemap.xml        # lists the articles sitemap
-curl -s https://wearechirpy.com/blogs/a-headucation.atom | grep -i "<title>"
+# every article URL (the feed below only has the latest ~30)
+curl -s https://wearechirpy.com/sitemap_articles_1.xml | grep -o '<loc>[^<]*' | grep -i 'keyword'
+# then confirm by searching a page's text for a sentence from the email
+curl -s "<post-url>" | grep -c "a distinctive sentence from the email"
 ```
 
-With store access you can search by title instead (`articles(first: 5, query: "title:'…'")`). If the post exists, see "Updating a post that's already live" below.
+With store access, search the store instead: `articles(first: 10, query: "keyword")`. Hidden drafts only show up in the store. If the post exists, see "Updating a post that's already live" below.
 
 **Does the `headucation` template exist on the live theme?** Open any post with `?view=headucation` added to its URL and look at the `<body>` class:
 
@@ -110,16 +112,19 @@ Give Ben the body HTML in a file or one code block, then these steps:
    - set the **Tags**
    - add the featured **Image** and its alt text
    - set **Theme template** to **headucation** (or **audio** if headucation isn't there yet)
-6. Under **Metafields**, set **Author name** to the email's author.
+6. Set **Author** to the email's author if they're in the list. Then, under **Metafields**, set **Author name** (the "by …" line) to the same person.
 7. Click **Save**. When it looks right, set Visibility to **Visible**.
 
 ## Updating a post that's already live
 
-Check with Ben first: saving a visible post changes the live page straight away.
+Check with Ben first: saving a visible post changes the live page straight away. Keep the post's URL, title and SEO fields unless Ben asks to change them. Keep anything the live post has that the email doesn't, such as references or links, because removing it would be a loss.
 
-To move an existing post onto the shared template:
+To move an existing post onto the shared template, once `headucation` exists:
 1. Put the full text into the post's content box (Show HTML, then paste).
 2. Set **Theme template** to **headucation**.
-3. Check the post, then save.
+3. Set **Author name** (and **Author**) to the person who wrote it, if they're wrong.
+4. Save, then open the live post and check it.
 
-After that, the post's old per-post template isn't used any more, and Haydon Power can tidy it up later. The same steps work through Route 1 or 2: use `articleUpdate` with the post's `id`.
+To undo, set the theme template back to the post's old one (its name is in the Theme template list). After the move, that old per-post template isn't used any more, and Haydon Power can tidy it up later.
+
+If `headucation` doesn't exist yet, leave live posts as they are and give Ben the text to use once it does. The same steps work through Route 1 or 2: use `articleUpdate` with the post's `id`.
