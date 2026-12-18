@@ -10,9 +10,11 @@
 **Is it already on the blog?** Older posts sometimes have a different title from the email, so look for the topic and a distinctive phrase, not only the headline:
 
 ```bash
-# every article URL (the feed below only has the latest ~30)
+# every published article URL
 curl -s https://wearechirpy.com/sitemap_articles_1.xml | grep -o '<loc>[^<]*' | grep -i 'keyword'
-# then confirm by searching a page's text for a sentence from the email
+# the latest ~30 posts, including very new ones the sitemap may not list yet
+curl -s https://wearechirpy.com/blogs/a-headucation.atom | grep -o '<title>[^<]*'
+# confirm by searching a post's text for a sentence from the email
 curl -s "<post-url>" | grep -c "a distinctive sentence from the email"
 ```
 
@@ -102,7 +104,7 @@ If the author isn't in the list, leave it for Ben and say so.
 
 ## Route 3: Ben pastes it in (no store access)
 
-Give Ben the body HTML in a file or one code block, then these steps:
+Give Ben the body HTML in a code block he can copy, then these steps:
 
 1. In Shopify admin, go to **Content → Blog posts → Add blog post**.
 2. Type the **Title**. In the content box, click **Show HTML** (the `<>` button) and paste the HTML.
@@ -115,11 +117,13 @@ Give Ben the body HTML in a file or one code block, then these steps:
    - add the featured **Image** and its alt text
    - set **Theme template** to **headucation** (or **audio** if headucation isn't there yet)
 6. Set **Author** to the email's author if they're in the list. Then, under **Metafields**, set **Author name** (the "by …" line) to the same person.
-7. Click **Save**. When it looks right, set Visibility to **Visible**.
+7. Click **Save**. When it looks right and the post is on the **headucation** template, set Visibility to **Visible**. On **audio** it stays hidden until Haydon Power has added headucation: tell Ben that's the one thing standing between him and publishing.
 
 ## Updating a post that's already live
 
-Check with Ben first: saving a visible post changes the live page straight away. Keep the post's URL, title and SEO fields unless Ben asks to change them. Keep anything the live post has that the email doesn't, such as references or links, because removing it would be a loss.
+Check with Ben first: saving a visible post changes the live page straight away.
+
+Most older posts keep their words in a one-off theme template, and their own text box is empty (`?view=audio` on the post shows a blank body). Correcting words inside those old templates is theme work, so pass it to Haydon Power. Your part is the clean text, ready for the move below. Keep the post's URL, title and SEO fields unless Ben asks to change them. Keep anything the live post has that the email doesn't, such as references or links, because removing it would be a loss.
 
 To move an existing post onto the shared template, once `headucation` exists:
 1. Put the full text into the post's content box (Show HTML, then paste).

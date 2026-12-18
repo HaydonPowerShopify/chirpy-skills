@@ -19,7 +19,7 @@ Why this matters: posts used to be hand-copied into a new theme template every w
 
 ## How to do it
 
-1. **Check it isn't already on the blog.** Posts sometimes go up under a different title, so match on the topic and a distinctive phrase, not just the headline (`references/publishing.md` shows where to look). If it's already there, lead with that when you reply to Ben and offer to update the live post instead. Preparing the clean text is still fine, since it changes nothing. The public blog can't show hidden drafts, so with no store access, mention that a hidden draft could exist. See "Updating a post that's already live" in `references/publishing.md`. Don't create a duplicate.
+1. **Check it isn't already on the blog.** Posts sometimes go up under a different title, so match on the topic and a distinctive phrase, not just the headline (`references/publishing.md` shows where to look). If it's already there, lead with that when you reply to Ben and offer to update the live post instead. Preparing the clean text is still fine, since it changes nothing. If a different post covers much of the same ground, mention it in one line. The public blog can't show hidden drafts, so with no store access, mention that a hidden draft could exist. See "Updating a post that's already live" in `references/publishing.md`. Don't create a duplicate.
 
 2. **Read the email carefully.** Transcribe every word in order. A long image export is easier to read in a few overlapping slices than in one go. Keep the structure: headline, any subheading, byline, headings, lists, bold, and any sign-off.
 
