@@ -25,7 +25,7 @@ git switch --no-track -c ben/<short-name> origin/<live-branch>
 git push -u origin ben/<short-name>   # first push: your branch, never the live one
 ```
 
-`--no-track` matters: without it, a plain `git push` from the new branch would aim at the live branch.
+`--no-track` matters: with tracking set, git's own hints (and some git settings) point a push at the live branch.
 
 **No repo access?** Pull the live theme into a new folder and track your changes there:
 
@@ -47,6 +47,8 @@ For a review that has to last longer, create a named unpublished theme. It appea
 
 ```bash
 shopify theme push --unpublished --theme "Ben – <short-name>" --store weare-chirpy.myshopify.com
+# later pushes to the same theme: use its ID, or every push creates another theme
+shopify theme push --theme <id> --store weare-chirpy.myshopify.com
 ```
 
 The push output includes the theme ID. Useful links:
@@ -55,12 +57,12 @@ The push output includes the theme ID. Useful links:
 - **Preview a new template before any page uses it:** add `view=<template-suffix>` to a page of the same type, e.g. `https://wearechirpy.com/pages/faqs?view=christmas-ad&preview_theme_id=<id>`. This works for page, product, collection and article templates.
 - **Theme editor:** `https://admin.shopify.com/store/weare-chirpy/themes/<id>/editor`
 
-Never use `--live`, `--allow-live`, `--publish` or `shopify theme publish`.
+Never push to live or publish: no `theme push --live`, `--allow-live`, `--publish` or `shopify theme publish`. Pulling from live (as above) is fine.
 
 ## Checking
 
 - `shopify theme check`. The theme already has some warnings, so fix only the new ones your change adds.
-- Theme check does **not** look inside template JSON. For every section in your template, open that section's `{% schema %}` and confirm:
+- Theme check only notices a missing section type in template JSON. It doesn't check settings, blocks or values. For every section in your template, open that section's `{% schema %}` and confirm:
   - the section `type` and every block `type` exist
   - every setting `id` exists
   - select values are among the listed options

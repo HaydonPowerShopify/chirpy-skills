@@ -26,13 +26,15 @@ curl -s "https://wearechirpy.com/blogs/a-headucation/parental-burnout-is-real?vi
 
 If the class includes `headucation`, the template exists. Otherwise use `audio`.
 
+If you can't run commands, open the same URLs with whatever web tool you have. If you can't check at all, tell Ben: he can pick `headucation` if it's in the Theme template list, or `audio` if not.
+
 ## Route 1: a Shopify connector
 
-If you're connected to the store through a Shopify connector or app that can create blog posts, use it. Create the post in the A Headucation blog, hidden, with the template and the SEO pack. If the connector can't set something (the template, SEO fields or author, for example), create the post anyway and list what Ben still needs to set by hand.
+If you're connected to the store through a Shopify connector or app that can create blog posts, use it. Create the post in the A Headucation blog, hidden, with the template and the SEO pack. If the connector can't set the template, SEO fields or author, create the post anyway and list what Ben still needs to set by hand. If it can't create the post as hidden, don't create it at all: use Route 3.
 
 ## Route 2: Shopify CLI (Claude Code, Codex and other terminal agents)
 
-1. Sign in once. It opens a browser for Ben to approve:
+1. Sign in. It opens a browser for Ben to approve, and needs repeating when the login expires:
    ```bash
    shopify store auth --store weare-chirpy.myshopify.com --scopes read_content,write_content,read_metaobjects,read_metaobject_definitions
    ```

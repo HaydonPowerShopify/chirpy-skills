@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """Check Shopify JSON templates against the theme's section schemas.
 
-`shopify theme check` doesn't look inside template JSON, so this catches the
-mistakes it misses: unknown section or block types, unknown settings, select
-values that aren't options, numbers outside a range's min/max, and colour
-schemes that don't exist.
+`shopify theme check` only notices a missing section type in template JSON.
+This also catches unknown block types and settings, select values that aren't
+options, numbers outside a range's min/max, and colour schemes that don't exist.
 
 Usage, from the theme folder:
     python3 path/to/check_templates.py templates/page.my-page.json [more.json ...]

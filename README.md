@@ -19,11 +19,11 @@ Pick the app you use.
 
 1. Open **Customize → Plugins** (in the desktop app, **Plugins** in the sidebar).
 2. Click **Add → Add marketplace** and enter `HaydonPowerShopify/chirpy-skills`.
-3. Install the **chirpy** plugin.
+3. Click **Add** next to the **chirpy** plugin.
 
 Alternatively, download `chirpy-skills.zip` from the [latest release](https://github.com/HaydonPowerShopify/chirpy-skills/releases/latest) and use **Add → Upload plugin**.
 
-Skills need **code execution** switched on: **Settings → Capabilities**.
+Skills need **code execution** switched on: **Settings → Capabilities**. On a Team plan, your admin controls this.
 
 ### Claude Code
 
@@ -58,14 +58,17 @@ npx skills add HaydonPowerShopify/chirpy-skills -g
 
 ## What each skill needs
 
-**chirpy-email-to-blog** works anywhere. It saves the post as a hidden draft when the assistant can reach your store, through the Shopify connector in Claude or the Shopify CLI in Claude Code or Codex. Without store access, it gives you the text ready to paste into **Shopify admin → Content → Blog posts**, with step-by-step instructions.
+**chirpy-email-to-blog** works anywhere. By default it gives you the post ready to paste into **Shopify admin → Content → Blog posts**, with step-by-step instructions. If the assistant can reach your store, through the Shopify CLI in Claude Code or Codex or a Shopify connection that can create blog posts, it saves the post as a hidden draft for you instead.
 
-**chirpy-theme-builder** needs an assistant that can work with files on your computer (Claude Code or Codex), plus:
+**chirpy-theme-builder** needs an assistant that can work with files on your computer (Claude Code or Codex). Haydon Power will do this one-time setup with you on a call:
 
-- access to the Chirpy theme on GitHub (Haydon Power will add you)
-- the [Shopify CLI](https://shopify.dev/docs/api/shopify-cli), signed in to the Chirpy store
+1. Haydon Power gives your GitHub account access to the Chirpy theme.
+2. Install [Claude Code](https://claude.com/claude-code) (or Codex), [Git](https://git-scm.com/downloads), [Python 3](https://www.python.org/downloads/) and the [Shopify CLI](https://shopify.dev/docs/api/shopify-cli).
+3. Download the theme to your computer: `git clone https://github.com/HaydonPowerShopify/chirpy.git`
+4. Sign the Shopify CLI in to the Chirpy store: `shopify theme list --store weare-chirpy.myshopify.com` (it opens a browser to approve).
+5. Open Claude Code in the `chirpy` folder and install the skills as above.
 
-Ask Haydon Power if you'd like a hand with the first setup.
+After that, open Claude Code in the `chirpy` folder and describe what you want.
 
 ---
 

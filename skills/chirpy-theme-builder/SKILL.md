@@ -43,17 +43,17 @@ This is a build skill, not a design skill. When Ben gives a reference, the refer
 
 5. **Preview it.** Push to a theme that isn't live: a development theme, or a new unpublished one. Share the preview link.
 
-   Never push to the live theme, never publish a theme, and never use `--live`, `--allow-live` or `--publish`. Those are HP's call.
+   Never push to the live theme and never publish a theme: no `theme push --live`, `--allow-live`, `--publish` or `theme publish`. Those are HP's call. Pulling a copy of the live theme is fine.
 
    Tell Ben that edits he makes in the preview theme's editor stay in that preview theme. To keep them, send them back so they go on the branch.
 
 6. **Check it yourself before Ben does.**
    - Open the preview at phone and desktop widths and compare it to the reference.
    - Look for console errors and broken images.
-   - Run `shopify theme check` and fix anything your change introduced. It doesn't validate template JSON, so also run `python3 scripts/check_templates.py templates/<your-template>.json` from the theme folder (the script sits in this skill's folder): it checks every section, block and setting against the sections' schemas.
+   - Run `shopify theme check` and fix anything your change introduced. It only notices a missing section type in template JSON, not wrong settings or values, so also run `python3 scripts/check_templates.py templates/<your-template>.json` from the theme folder (the script sits in this skill's folder): it checks every section, block and setting against the sections' schemas.
    - If you can't open a browser, say so plainly rather than claiming it looks right.
 
-7. **Hand over.** Commit to your branch and push it. If you have GitHub access, open a pull request into the live branch for HP to review, but don't merge it yourself. Without GitHub, give Ben the branch name and preview link to send to HP.
+7. **Hand over.** Commit to your branch and push it. If you have GitHub access, open a pull request into the live branch for HP to review, but don't merge it yourself. Without GitHub, give Ben the branch name and preview link to send to HP. Without the repo at all, push to a named unpublished theme (it stays in the admin's theme list) and give HP its name and the list of changed files.
 
    Then tell Ben, in plain words:
    - what you built
