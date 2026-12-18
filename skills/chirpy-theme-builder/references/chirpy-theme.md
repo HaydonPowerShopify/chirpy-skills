@@ -51,7 +51,7 @@ shopify theme push --unpublished --theme "Ben – <short-name>" --store weare-ch
 shopify theme push --theme <id> --store weare-chirpy.myshopify.com
 ```
 
-The push output includes the theme ID. Useful links:
+The push output (`--json`) includes the theme ID plus a ready-made `preview_url` and `editor_url`. Useful links:
 
 - **Preview:** `https://wearechirpy.com/<path>?preview_theme_id=<id>`
 - **Preview a new template before any page uses it:** add `view=<template-suffix>` to a page of the same type, e.g. `https://wearechirpy.com/pages/faqs?view=christmas-ad&preview_theme_id=<id>`. This works for page, product, collection and article templates.
