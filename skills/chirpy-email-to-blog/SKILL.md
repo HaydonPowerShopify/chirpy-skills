@@ -15,7 +15,7 @@ Each week Chirpy sends "A Headucation", an email for parents written by Chirpy's
 - **No theme work.** The text goes into the article body and the post uses the shared `headucation` article template. Nobody needs to create a new theme template each week.
 - **Hidden until Chirpy says go.** A new post is saved hidden (as a draft). Ben reviews it and publishes it himself.
 
-Why this matters: posts used to be hand-copied into a new theme template every week. That was slow and caused slips: text from the previous post left at the top, the wrong author in Google's data, and a "References" link pointing at another post's sources.
+Why this matters: copying each post by hand into a new theme template every week is slow and easy to get wrong, with text carried over from the last post or links pointing at the wrong place. Going straight from the email into the post avoids that.
 
 ## How to do it
 
@@ -35,7 +35,7 @@ Why this matters: posts used to be hand-copied into a new theme template every w
    - Fix obvious typos and punctuation slips, and list them for Ben. Keep the email's own spelling choices.
    - If you can't read a word or a number, mark it `[CHECK: …]` rather than guess.
 
-4. **Add nothing that isn't in the email.** No new facts, figures, studies, quotes, product claims or health claims, and don't strengthen a claim ("may help" stays "may help"). Chirpy sells food supplements, and UK rules only allow approved health claims, so this is a legal point as well as an honesty one. If the email itself makes a strong claim (for example "safe and effective"), keep the wording but point it out to Ben.
+4. **Add nothing that isn't in the email.** No new facts, figures, studies, quotes, product claims or health claims, and don't strengthen a claim ("may help" stays "may help"). Chirpy sells food supplements, and UK rules only allow approved health claims, so this is a legal point as well as an honesty one. If the email itself makes a strong claim about what a product does, keep the wording but point it out to Ben.
 
 5. **Apply the house touches** in `references/house-style.md`: who the author is, credentials when the email gives them, a References list if the email cites sources, Chirpy's own names kept exactly as written, and a plain text link where the email points to a product or page.
 

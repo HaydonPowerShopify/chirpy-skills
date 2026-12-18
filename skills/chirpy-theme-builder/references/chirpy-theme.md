@@ -15,7 +15,7 @@ curl -s https://wearechirpy.com | grep -o 'Shopify.theme = {[^}]*}'
 # → {"name":"chirpy/<live-branch>", ... "role":"main"}
 ```
 
-In December 2026 that was `New-quiz-front-page/TSK-10934`. It changes whenever HP switches the live theme, so check every time.
+It's usually a feature branch rather than `main`, and it changes whenever HP switches the live theme, so check every time.
 
 Start each change from the latest live branch, on a branch of its own:
 
@@ -143,6 +143,6 @@ Avoid `custom-liquid` for anything Ben will want to edit later.
 - `main` is behind the live branch. Building from `main` would undo months of live changes.
 - Theme-editor saves land on the live branch at any time, so fetch just before you branch and again before you open the pull request. If the same template changed on live meanwhile (the homepage often does), rebase onto the latest live branch and keep both sets of changes.
 - A template holds at most 25 sections. The homepage is close to that limit.
-- Some sections have small quirks or bugs. Look at a section on the live site before reusing it, and tell HP about anything odd rather than fixing it inside an unrelated change.
+- Look at a section on the live site before reusing it, and tell HP about anything that looks off rather than changing it inside an unrelated change.
 - New templates don't appear on a page until they're assigned: Shopify admin → the page, product or collection → Theme template. Assign them to a hidden test page first.
 - There are 50 `article.*.json` templates, one per blog post. Don't add more: blog posts now share the `headucation` template (see the chirpy-email-to-blog skill).
