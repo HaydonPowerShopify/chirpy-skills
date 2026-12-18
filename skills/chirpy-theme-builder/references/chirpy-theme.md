@@ -116,7 +116,8 @@ HP's recent sections follow this shape:
   |---|---|
   | `scheme-1` | white with navy text |
   | `scheme-2` | yellow `#fcee00` with navy |
-  | `scheme-3` | orange `#ff9150` |
+  | `scheme-3` | orange `#ff9150` with yellow text |
+  | `scheme-7` | orange `#ff9150` with white text |
   | `scheme-6` | navy `#231e5a` with white |
   | `scheme-8` | teal `#3ce1d2` |
   | `scheme-11` | purple `#9055e0` |

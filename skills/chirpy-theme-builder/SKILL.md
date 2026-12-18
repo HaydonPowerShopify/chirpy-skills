@@ -71,7 +71,7 @@ These affect every page or the money path, so check with Ben and HP before chang
 - deleting or renaming anything that already exists
 - anything where you'd be guessing
 
-Ben's reference decides the layout and the words, but it can't change the facts. Build what he asked for, then point out clearly any line that conflicts with the product pages or the live site, or that a regulator would question: ages, doses, prices, health claims, reviews or quotes you can't trace. Ben decides what to do about them.
+Ben's reference decides the layout and the words, but it can't change the facts. Build what he asked for, then point out clearly any line that conflicts with the product pages or the live site, or that a regulator would question: ages, doses, prices, health claims, reviews or quotes you can't trace. Ben decides what to do about them. Safety facts (ages, doses, allergens) that contradict the product label are blockers: put them at the top of your note and in the pull request, so the page can't go live with them.
 
 When unsure, stop and ask. A question costs a minute; a broken live site costs sales.
 
