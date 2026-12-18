@@ -4,7 +4,7 @@ Two skills for Chirpy's Shopify store (wearechirpy.com), made by [Haydon Power](
 
 | Skill | What it does | Say something like |
 |---|---|---|
-| **chirpy-email-to-blog** | Turns the weekly *A Headucation* email into a blog post, as real text Google can read, and saves it as a hidden draft for you to check and publish. | "Here's this week's Headucation email, put it on the blog" (attach the PNG or PDF) |
+| **chirpy-email-to-blog** | Turns the weekly *A Headucation* email into a blog post, as real text Google can read. You get it ready to paste in, or saved as a hidden draft if the assistant can reach your store. | "Here's this week's Headucation email, put it on the blog" (attach the PNG or PDF) |
 | **chirpy-theme-builder** | Builds new pages, templates and sections on the Chirpy theme from your reference or idea, and gives you a preview link. It never touches the live site. | "Build this as a new landing page template" (attach the HTML or design) |
 
 You don't need to type the skill's name. Describe what you want and the assistant picks the right skill.

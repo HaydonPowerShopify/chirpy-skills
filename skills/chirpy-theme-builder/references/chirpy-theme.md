@@ -12,7 +12,7 @@ The live theme is connected to one git branch, and every theme-editor save is co
 
 ```bash
 curl -s https://wearechirpy.com | grep -o 'Shopify.theme = {[^}]*}'
-# → {"name":"chirpy/<live-branch>", ... "role":"main"}
+# → {"name":"chirpy\/<live-branch>", ... "role":"main"}   (the slash prints as \/)
 ```
 
 It's usually a feature branch rather than `main`, and it changes whenever HP switches the live theme, so check every time.
@@ -46,7 +46,7 @@ shopify theme push --development --development-context ben-<short-name> \
 For a review that has to last longer, create a named unpublished theme. It appears under Online Store → Themes and counts towards the 20-theme limit, so delete it once the change is merged.
 
 ```bash
-shopify theme push --unpublished --theme "Ben – <short-name>" --store weare-chirpy.myshopify.com
+shopify theme push --unpublished --theme "Ben – <short-name>" --store weare-chirpy.myshopify.com --json
 # later pushes to the same theme: use its ID, or every push creates another theme
 shopify theme push --theme <id> --store weare-chirpy.myshopify.com
 ```
@@ -145,4 +145,4 @@ Avoid `custom-liquid` for anything Ben will want to edit later.
 - A template holds at most 25 sections. The homepage is close to that limit.
 - Look at a section on the live site before reusing it, and tell HP about anything that looks off rather than changing it inside an unrelated change.
 - New templates don't appear on a page until they're assigned: Shopify admin → the page, product or collection → Theme template. Assign them to a hidden test page first.
-- There are 50 `article.*.json` templates, one per blog post. Don't add more: blog posts now share the `headucation` template (see the chirpy-email-to-blog skill).
+- There are about 50 older `article.*.json` templates, most made for a single blog post. Don't add more: blog posts now share the `headucation` template (see the chirpy-email-to-blog skill).
